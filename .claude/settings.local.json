@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(kill 98265)",
+      "mcp__playwright__browser_run_code",
+      "mcp__playwright__browser_resize",
+      "Bash(find /Users/liubin/Rednote/rennote-convert-skill -type f -exec ls -lh {} ;)"
+    ]
+  }
+}
